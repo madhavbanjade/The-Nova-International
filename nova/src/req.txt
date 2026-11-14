@@ -1,0 +1,1 @@
+when i am asking for you to desing please be remeber firtst see theme.css if there is anything or not if not and the task is repetetedv please add on that file.. and also do not write css by yourself if there is alternative in tailwind css of that use that one

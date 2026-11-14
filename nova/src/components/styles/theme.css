@@ -1,0 +1,26 @@
+:root {
+  --blue: #0b57b0;
+  --primary: var(--blue);
+  --blue-dark: #073f82;
+  --green: #6db33f;
+  --green-dark: #4f8d29;
+  --ink: #1f2937;
+  --muted: #64748b;
+  --light: #f5f8fc;
+  --line: #dce6f0;
+  --white: #fff;
+
+  --serif: var(--font-serif-en), var(--font-serif-jp), "Source Serif 4", "Noto Serif JP", serif;
+  --sans: var(--font-inter), var(--font-sans-jp), Inter, "Noto Sans JP", sans-serif;
+}
+
+@theme {
+  --font-serif: var(--serif);
+  --font-sans: var(--sans);
+  --color-blue: var(--blue);
+  --color-green: var(--green);
+  --color-green-dark: var(--green-dark);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+}
+
