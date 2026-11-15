@@ -4,10 +4,14 @@
   --blue-dark: #073f82;
   --green: #6db33f;
   --green-dark: #4f8d29;
+  --navy: #101e33;
+  --navy-line: #293b55;
+  --footer-muted: #a9bfd8;
   --ink: #1f2937;
   --muted: #64748b;
-  --light: #f5f8fc;
+  --copy-muted: #64748b;
   --line: #dce6f0;
+  --light: #f5f8fc;
   --white: #fff;
 
   --serif: var(--font-serif-en), var(--font-serif-jp), "Source Serif 4", "Noto Serif JP", serif;
@@ -20,8 +24,14 @@
   --color-blue: var(--blue);
   --color-green: var(--green);
   --color-green-dark: var(--green-dark);
+  --color-navy: var(--navy);
+  --color-navy-line: var(--navy-line);
+  --color-footer-muted: var(--footer-muted);
   --color-ink: var(--ink);
   --color-muted: var(--muted);
+  --color-copy-muted: var(--copy-muted);
+  --color-line: var(--line);
+  --color-light: var(--light);
 }
 
 @layer base {
