@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
-import { Inter, Noto_Sans_JP, Noto_Serif_JP, Source_Serif_4 } from "next/font/google";
+import { Inter, Noto_Sans_JP, Noto_Serif_JP, Source_Serif_4, Geist } from "next/font/google";
 import "./globals.css";
 import Header from "../components/layout/header";
+import { cn } from "@/src/components/lib/utils";
 
 const inter = Inter({ 
   subsets: ["latin"], 
@@ -15,9 +16,7 @@ const serifEn = Source_Serif_4({
    variable: "--font-serif-en", 
    display: "swap",
 });
-const sansJp = Noto_Sans_JP({
-  weight: ["400", "500", "700"], variable: "--font-sans-jp", preload: false, display: "swap",
-});
+const geist = Geist({subsets:['latin'],variable:'--font-sans'});
 const serifJp = Noto_Serif_JP({
   weight: ["600", "700"], variable: "--font-serif-jp", preload: false, display: "swap",
 });
@@ -33,7 +32,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html className={`${inter.variable} ${serifEn.variable} ${sansJp.variable} ${serifJp.variable} scroll-smooth`}>
+    <html className={cn("scroll-smooth", inter.variable, serifEn.variable, serifJp.variable, "font-sans", geist.variable)}>
       <body className="bg-white font-sans text-base font-normal leading-[1.65] text-ink">
         <Header />
         {children}

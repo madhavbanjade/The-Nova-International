@@ -5,6 +5,7 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { ArrowRight, Menu, Phone, X } from "lucide-react";
+import { Button } from "../ui/button";
 
 const links = [
   { label: "Home", href: "/" },
@@ -21,7 +22,7 @@ export default function Header() {
   return (
     <header className="w-full bg-white text-slate-700 shadow-sm">
       <div className="hidden bg-blue text-white md:block">
-        <div className="mx-auto flex h-[34px] max-w-[1200px] items-center justify-between px-5">
+        <div className="container mx-auto flex h-[34px] items-center justify-between px-5">
           <p className="text-[11px] font-semibold">
             Foreign talent recruitment &amp; settlement support in Oyama, Tochigi
           </p>
@@ -36,7 +37,7 @@ export default function Header() {
       </div>
 
       <div className="border-t-[5px] border-blue">
-        <div className="mx-auto flex min-h-[68px] max-w-[1200px] items-center justify-between px-5">
+        <div className="container mx-auto flex min-h-[68px] items-center justify-between px-5">
           <Link href="/" aria-label="Nova International home" className="block h-[46px] w-[210px] shrink-0">
             <Image
               src="/logo-header.png"
@@ -67,12 +68,14 @@ export default function Header() {
               <span className="text-slate-400">|</span>
               <span className="text-slate-400">日本語</span>
             </div>
-            <Link
-              href="/contact"
-              className="flex h-10 items-center gap-4 rounded-md bg-green px-5 text-sm font-bold text-white transition-colors hover:bg-green-dark"
+            <Button
+              render={<Link href="/contact" />}
+              variant="green"
+              size="sm"
+              className="gap-4 rounded-md px-5 text-sm font-bold"
             >
-              Contact <ArrowRight aria-hidden="true" className="h-4 w-4" />
-            </Link>
+              Contact <ArrowRight aria-hidden="true" />
+            </Button>
           </nav>
 
           <div className="flex items-center gap-4 lg:hidden">
@@ -81,16 +84,18 @@ export default function Header() {
               <span className="text-slate-400">|</span>
               <span className="text-slate-400">日本語</span>
             </div>
-            <button
+            <Button
               type="button"
+              variant="ghost"
+              size="icon"
               aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
               aria-expanded={menuOpen}
               aria-controls="mobile-navigation"
               onClick={() => setMenuOpen((open) => !open)}
-              className="flex h-10 w-10 items-center justify-center text-blue"
+              className="text-blue"
             >
               {menuOpen ? <X aria-hidden="true" className="h-5 w-5" /> : <Menu aria-hidden="true" className="h-5 w-5" />}
-            </button>
+            </Button>
           </div>
         </div>
       </div>
@@ -111,13 +116,13 @@ export default function Header() {
               </Link>
             );
           })}
-          <Link
-            href="/contact"
-            onClick={() => setMenuOpen(false)}
-            className="mt-4 flex h-12 items-center justify-center gap-4 rounded-md bg-green text-sm font-bold text-white hover:bg-green-dark"
+          <Button
+            render={<Link href="/contact" onClick={() => setMenuOpen(false)} />}
+            variant="green"
+            className="mt-4 h-12 w-full gap-4 rounded-md text-sm font-bold"
           >
-            Contact <ArrowRight aria-hidden="true" className="h-4 w-4" />
-          </Link>
+            Contact <ArrowRight aria-hidden="true" />
+          </Button>
         </nav>
       )}
     </header>

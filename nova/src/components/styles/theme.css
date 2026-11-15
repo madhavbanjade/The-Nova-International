@@ -24,3 +24,33 @@
   --color-muted: var(--muted);
 }
 
+@layer base {
+  body {
+    font-family: var(--sans);
+    font-weight: 400;
+    font-size: 1rem;
+    color: var(--ink);
+    background: #fff;
+    line-height: 1.65;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--serif);
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 600;
+    line-height: 1.05;
+    letter-spacing: -0.04em;
+    max-width: 700px;
+  }
+
+  .eyebrow {
+    display: block;
+    margin-bottom: 18px;
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+}
+
