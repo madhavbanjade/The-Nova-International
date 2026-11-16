@@ -37,7 +37,7 @@ export default async function PhilosophyStories({ locale }: PhilosophyStoriesPro
           <Card className="rounded-md border-0 bg-light py-0 shadow-none ring-0">
             <CardContent className="px-6 py-7 sm:px-8 sm:py-9">
               <div className="flex items-center gap-3">
-                <Image src="/favicon.png" alt="" width={44} height={44} className="h-11 w-11 shrink-0 object-contain" />
+                <Image src="/favicon.png" alt="" width={44} height={44} unoptimized className="h-11 w-11 shrink-0 object-contain" />
                 <div className="min-w-0">
                   <p className="font-serif text-sm font-bold tracking-wide text-ink sm:text-base">{t("brandName")}</p>
                   <p className="mt-1 text-[10px] font-medium tracking-[0.14em] text-copy-muted">{t("brandLegalName")}</p>

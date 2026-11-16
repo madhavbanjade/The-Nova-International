@@ -23,10 +23,10 @@ export default async function HomeHero({ locale, imageSrc }: HomeHeroProps) {
           </h1>
           <p className="mt-4 max-w-[400px] text-sm leading-relaxed text-copy-muted">{t("description")}</p>
           <div className="mt-6 flex flex-wrap gap-2">
-            <Button render={<Link href="/companies" />} variant="primary" size="sm" className="h-9 gap-3 rounded-sm px-4 font-bold">
+            <Button render={<Link href="/companies" />} nativeButton={false} variant="primary" size="sm" className="h-9 gap-3 rounded-sm px-4 font-bold">
               {t("companiesButton")} <ArrowRight aria-hidden="true" className="h-3.5 w-3.5" />
             </Button>
-            <Button render={<Link href="/job-seekers" />} variant="outline" size="sm" className="h-9 gap-3 rounded-sm px-4 font-bold">
+            <Button render={<Link href="/job-seekers" />} nativeButton={false} variant="outline" size="sm" className="h-9 gap-3 rounded-sm px-4 font-bold">
               {t("jobSeekersButton")} <ArrowRight aria-hidden="true" className="h-3.5 w-3.5" />
             </Button>
           </div>

@@ -115,6 +115,9 @@
     "privacyPrefix": "I agree to the",
     "privacySuffix": ".",
     "send": "Send Inquiry",
+    "sending": "Sending…",
+    "submitSuccess": "Thank you. Your inquiry has been sent.",
+    "submitError": "We couldn’t send your inquiry. Please try again or contact us by phone.",
     "callUs": "Call us",
     "visitUs": "Visit us",
     "businessHours": "Mon–Sat 8:00–17:00"
@@ -239,6 +242,24 @@
     "accessEyebrow": "Access / アクセス",
     "mapTitle": "Visit us in Oyama.",
     "mapLabel": "Map showing Nova International in Oyama, Tochigi"
+  },
+  "PrivacyPolicy": {
+    "draftLabel": "Draft preview",
+    "draftNotice": "This is sample policy copy for layout review. Confirm and replace it with Nova International’s approved privacy policy before publication.",
+    "updatedLabel": "Last updated",
+    "updatedValue": "Draft",
+    "contentsTitle": "On this page",
+    "sections": [
+      { "title": "1. Information we may collect", "paragraphs": ["When you contact us or apply for support, we may receive details such as your name, email address, phone number, company name, and the information you choose to include in your message.", "Please avoid sending sensitive personal information through the general inquiry form unless we have asked you to provide it through an appropriate channel."] },
+      { "title": "2. How information may be used", "paragraphs": ["Information may be used to respond to inquiries, discuss recruitment and settlement support, coordinate requested services, and maintain communication with people and organizations that contact us.", "The final policy should describe the organization’s actual purposes and lawful basis for each use of personal information."] },
+      { "title": "3. Sharing and service providers", "paragraphs": ["Information may be handled by service providers who help operate the website or deliver requested communications. The final policy should identify the relevant categories of providers and explain the safeguards that apply.", "Personal information should not be shared for unrelated purposes without an appropriate basis or notice."] },
+      { "title": "4. Retention and security", "paragraphs": ["Information should be kept only for as long as needed for the purposes described in the approved policy or as otherwise required. Appropriate administrative and technical measures should be used to protect it.", "The retention periods and specific safeguards need to be confirmed by Nova International before this draft is published."] },
+      { "title": "5. Your requests", "paragraphs": ["You may contact Nova International to ask about personal information you have provided or to request an appropriate correction or deletion. Requests may require identity confirmation before they can be handled.", "The final policy should confirm which requests are available and the process and contact details for making them."] },
+      { "title": "6. Changes to this policy", "paragraphs": ["If the privacy policy changes, the approved version should explain how updates will be communicated and when they take effect."] }
+    ],
+    "questionsTitle": "Questions about privacy?",
+    "questionsDescription": "Contact Nova International with a privacy-related inquiry.",
+    "contactLink": "Contact us"
   },
   "HomeSections": {
     "whyEyebrow": "Why Nova International",

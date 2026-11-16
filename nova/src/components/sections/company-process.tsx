@@ -94,7 +94,7 @@ export default async function CompanyProcess({ locale }: CompanyProcessProps) {
             </CardHeader>
             <CardContent className="px-6 pb-6 sm:px-8 sm:pb-8">
               <p className="text-sm leading-relaxed text-copy-muted">{t("contactDescription")}</p>
-              <Button render={<Link href="/contact" />} variant="outline" size="sm" className="mt-5 h-10 gap-3 rounded-sm px-4 text-xs font-bold">
+              <Button render={<Link href="/contact" />} nativeButton={false} variant="outline" size="sm" className="mt-5 h-10 gap-3 rounded-sm px-4 text-xs font-bold">
                 {t("contactButton")} <ArrowRight aria-hidden="true" />
               </Button>
             </CardContent>

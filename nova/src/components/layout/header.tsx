@@ -70,6 +70,7 @@ export default function Header() {
             <LanguageSwitcher className="text-[11px]" />
             <Button
               render={<Link href="/contact" />}
+              nativeButton={false}
               variant="green"
               size="sm"
               className="gap-4 rounded-md px-5 text-sm font-bold"
@@ -114,6 +115,7 @@ export default function Header() {
           })}
           <Button
             render={<Link href="/contact" onClick={() => setMenuOpen(false)} />}
+            nativeButton={false}
             variant="green"
             className="mt-4 h-12 w-full gap-4 rounded-md text-sm font-bold"
           >

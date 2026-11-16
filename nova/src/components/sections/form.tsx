@@ -27,6 +27,7 @@ export default function InquiryForm({ variant }: InquiryFormProps) {
   const formId = `inquiry-${variant}`;
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [validationAttempted, setValidationAttempted] = useState(false);
+  const [submission, setSubmission] = useState<"idle" | "sending" | "success" | "error">("idle");
 
   const getFieldError = (name: string, value: string) => {
     if (name === "name" && !value.trim()) return t("nameWarning");
@@ -49,9 +50,10 @@ export default function InquiryForm({ variant }: InquiryFormProps) {
     });
   };
 
-  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    const formData = new FormData(event.currentTarget);
+    const form = event.currentTarget;
+    const formData = new FormData(form);
     const nextErrors: Record<string, string> = {};
 
     for (const name of ["name", "email", "message"]) {
@@ -62,6 +64,37 @@ export default function InquiryForm({ variant }: InquiryFormProps) {
 
     setValidationAttempted(true);
     setErrors(nextErrors);
+    if (Object.keys(nextErrors).length) {
+      setSubmission("idle");
+      return;
+    }
+
+    setSubmission("sending");
+    try {
+      const response = await fetch("/api/forms", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          type: variant,
+          name: String(formData.get("name") ?? ""),
+          company: String(formData.get("company") ?? ""),
+          email: String(formData.get("email") ?? ""),
+          phone: String(formData.get("phone") ?? ""),
+          inquiryType: String(formData.get("inquiryType") ?? ""),
+          message: String(formData.get("message") ?? ""),
+          privacyConsent: formData.get("privacyConsent") === "on",
+          website: String(formData.get("website") ?? ""),
+        }),
+      });
+      const result: { ok?: boolean } = await response.json().catch(() => ({}));
+      if (!response.ok || !result.ok) throw new Error("Submission failed");
+      form.reset();
+      setErrors({});
+      setValidationAttempted(false);
+      setSubmission("success");
+    } catch {
+      setSubmission("error");
+    }
   };
 
   const renderField = (name: FieldName) => {
@@ -117,6 +150,7 @@ export default function InquiryForm({ variant }: InquiryFormProps) {
               className={`mt-6 grid grid-cols-1 gap-x-5 gap-y-5 sm:grid-cols-2 ${variant === "companies" ? "rounded-sm bg-light p-6 sm:p-8" : ""}`}
               onSubmit={handleSubmit}
             >
+              <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
               {fieldNames.map(renderField)}
 
               {isContact && (
@@ -182,9 +216,12 @@ export default function InquiryForm({ variant }: InquiryFormProps) {
               </div>
 
               <div className="sm:col-span-2">
-                <Button type="submit" variant="green" size="sm" className="h-10 gap-3 rounded-sm px-4 text-xs font-bold">
-                  {t("send")} <ArrowRight aria-hidden="true" className="h-3.5 w-3.5" />
+                <Button type="submit" variant="green" size="sm" disabled={submission === "sending"} className="h-10 gap-3 rounded-sm px-4 text-xs font-bold">
+                  {submission === "sending" ? t("sending") : t("send")}
+                  {submission !== "sending" && <ArrowRight aria-hidden="true" className="h-3.5 w-3.5" />}
                 </Button>
+                {submission === "success" && <p role="status" className="mt-3 text-sm font-medium text-green-dark">{t("submitSuccess")}</p>}
+                {submission === "error" && <p role="alert" className="mt-3 text-sm font-medium text-red-600">{t("submitError")}</p>}
               </div>
             </form>
           </div>
