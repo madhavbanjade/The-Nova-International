@@ -16,7 +16,7 @@ const links = [
   { label: "company", href: "/company" },
 ];
 const siteContainerClass = "mx-auto w-full max-w-[1280px] px-5 sm:px-8 lg:px-10";
-
+// header
 export default function Header() {
   const t = useTranslations("Header");
   const pathname = usePathname();
