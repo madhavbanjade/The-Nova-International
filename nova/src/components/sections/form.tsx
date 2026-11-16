@@ -1,6 +1,6 @@
 "use client";
 
-import { MapPin, Phone, ArrowRight } from "lucide-react";
+import { MapPin, Phone, ArrowRight, LoaderCircle } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useState, type FormEvent } from "react";
 import { Link } from "@/src/i18n/navigation";
@@ -217,6 +217,7 @@ export default function InquiryForm({ variant }: InquiryFormProps) {
 
               <div className="sm:col-span-2">
                 <Button type="submit" variant="green" size="sm" disabled={submission === "sending"} className="h-10 gap-3 rounded-sm px-4 text-xs font-bold">
+                  {submission === "sending" ? <LoaderCircle aria-hidden="true" className="h-3.5 w-3.5 animate-spin" /> : null}
                   {submission === "sending" ? t("sending") : t("send")}
                   {submission !== "sending" && <ArrowRight aria-hidden="true" className="h-3.5 w-3.5" />}
                 </Button>

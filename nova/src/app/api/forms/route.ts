@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
-import nodemailer from "nodemailer";
 import { renderInquiryNotification } from "@/src/lib/inquiry-email-template";
+import { getMailTransporter } from "@/src/lib/mail-transporter";
 
 const inquiryTypes = {
   companies: "Company inquiry",
@@ -65,11 +65,11 @@ export async function POST(request: Request) {
   ].join("\n\n");
 
   try {
-    const transporter = nodemailer.createTransport({
+    const transporter = getMailTransporter({
       host: SMTP_HOST,
       port,
-      secure: port === 465,
-      auth: { user: SMTP_USER, pass: SMTP_PASS },
+      user: SMTP_USER,
+      password: SMTP_PASS,
     });
 
     await transporter.sendMail({

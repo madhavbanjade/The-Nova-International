@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
+import { heroImagePlaceholder } from "@/src/lib/images";
 
 type PageHeroProps = {
   locale: string;
@@ -18,6 +19,8 @@ export default async function PageHero({ locale, page, imageSrc }: PageHeroProps
           alt={t(`${page}.alt`)}
           fill
           preload
+          placeholder="blur"
+          blurDataURL={heroImagePlaceholder}
           sizes="(max-width: 767px) 100vw, (max-width: 1199px) 42vw, 45vw"
           className="object-cover"
         />

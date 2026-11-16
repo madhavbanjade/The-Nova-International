@@ -2,6 +2,7 @@ import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 import { ArrowRight, HandHeart } from "lucide-react";
 import { Link } from "@/src/i18n/navigation";
+import { heroImagePlaceholder } from "@/src/lib/images";
 import { Button } from "../ui/button";
 
 type HomeHeroProps = {
@@ -43,6 +44,8 @@ export default async function HomeHero({ locale, imageSrc }: HomeHeroProps) {
               alt={t("imageAlt")}
               fill
               preload
+              placeholder="blur"
+              blurDataURL={heroImagePlaceholder}
               sizes="(max-width: 1023px) 100vw, 365px"
               className="object-cover"
             />
