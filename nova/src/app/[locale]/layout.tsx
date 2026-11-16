@@ -9,6 +9,7 @@ import { routing } from "@/src/i18n/routing";
 import Header from "@/src/components/layout/header";
 import Footer from "@/src/components/layout/footer";
 import RouteScrollReset from "@/src/components/layout/route-scroll-reset";
+import { siteName, siteUrl } from "@/src/lib/site-config";
 import "./globals.css";
 
 const inter = Inter({
@@ -56,6 +57,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: t("title"),
     description: t("description"),
+    metadataBase: siteUrl,
+    applicationName: siteName,
+    robots: { index: true, follow: true },
     icons: {
       icon: "/favicon.png",
       shortcut: "/favicon.png",
@@ -79,8 +83,8 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
   const messages = await getMessages();
 
   return (
-    <html lang={locale} className={`${inter.variable} ${serifEn.variable} ${sansJp.variable} ${serifJp.variable} ${geist.variable} scroll-smooth font-sans`}>
-      <body className="bg-white font-sans text-base font-normal leading-[1.65] text-ink">
+    <html lang={locale === "jp" ? "ja" : locale} className={`${inter.variable} ${serifEn.variable} ${sansJp.variable} ${serifJp.variable} ${geist.variable} scroll-smooth font-sans`}>
+      <body className="overflow-x-clip bg-white font-sans text-base font-normal leading-[1.65] text-ink">
         <NextIntlClientProvider messages={messages}>
           <Header />
           <RouteScrollReset />

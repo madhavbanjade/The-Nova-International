@@ -41,7 +41,7 @@ export default function Header() {
 
       <div>
         <div className={`${siteContainerClass} flex min-h-[68px] items-center justify-between`}>
-          <Link href="/" aria-label={t("homeLabel")} className="relative block h-[46px] w-[210px] shrink-0 overflow-hidden">
+          <Link href="/" aria-label={t("homeLabel")} className="relative block h-[34px] w-[150px] shrink-0 overflow-hidden sm:h-[42px] sm:w-[185px] lg:h-[46px] lg:w-[210px]">
             <Image
               src="/logo-header.png"
               alt={t("homeLabel")}
@@ -49,7 +49,7 @@ export default function Header() {
               height={896}
               unoptimized
               priority
-              className="absolute left-0 top-[-23px] h-[106px] w-full max-w-none object-fill"
+              className="absolute left-0 top-[-17px] h-[76px] w-full max-w-none object-fill sm:top-[-20px] sm:h-[93px] lg:top-[-23px] lg:h-[106px]"
             />
           </Link>
 
@@ -79,7 +79,7 @@ export default function Header() {
             </Button>
           </nav>
 
-          <div className="flex items-center gap-4 lg:hidden">
+          <div className="flex shrink-0 items-center gap-2 sm:gap-4 lg:hidden">
             <LanguageSwitcher className="text-[11px]" />
             <Button
               type="button"

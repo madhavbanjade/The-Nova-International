@@ -10,7 +10,7 @@ type LanguageSwitcherProps = {
 export default function LanguageSwitcher({ className }: LanguageSwitcherProps) {
   const locale = useLocale();
   const pathname = usePathname();
-  const item = (code: "en" | "ja", label: string) => (
+  const item = (code: "en" | "jp", label: string) => (
     <Link
       href={pathname}
       locale={code}
@@ -26,7 +26,7 @@ export default function LanguageSwitcher({ className }: LanguageSwitcherProps) {
     <div className={`flex items-center gap-2 text-sm ${className ?? ""}`}>
       {item("en", "EN")}
       <span aria-hidden="true" className="">|</span>
-      {item("ja", "日本語")}
+      {item("jp", "日本語")}
     </div>
   );
 }

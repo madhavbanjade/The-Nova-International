@@ -3,6 +3,9 @@ import createNextIntlPlugin from "next-intl/plugin";
 
 const nextConfig: NextConfig = {
   /* config options here */
+  env: {
+    COPYRIGHT_YEAR: String(new Date().getFullYear()),
+  },
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {

@@ -1,7 +1,73 @@
 {
   "Metadata": {
-    "title": "Nova International | Foreign Talent Recruitment",
-    "description": "Foreign talent recruitment and settlement support in Oyama, Tochigi."
+    "title": "Foreign Worker Recruitment & Support in Oyama, Tochigi | Nova International",
+    "description": "Foreign talent recruitment and settlement support in Oyama, Tochigi. Support for employers and people building a life and career in Japan.",
+    "home": {
+      "title": "Foreign Talent Recruitment & Settlement Support | Nova International",
+      "description": "Recruitment coordination, pre-arrival preparation and settlement support for companies and foreign workers in Oyama, Tochigi.",
+      "keywords": [
+        "foreign talent recruitment Japan",
+        "foreign worker support Tochigi",
+        "settlement support Japan",
+        "hire foreign workers Oyama"
+      ]
+    },
+    "companies": {
+      "title": "Hire and Support Foreign Talent in Japan | Nova International",
+      "description": "Practical foreign worker recruitment coordination, onboarding and long-term settlement support for employers in Oyama, Tochigi.",
+      "keywords": [
+        "hire foreign workers Japan",
+        "foreign talent recruitment Tochigi",
+        "foreign employee onboarding Japan",
+        "foreign worker retention support"
+      ]
+    },
+    "jobSeekers": {
+      "title": "Work in Japan: Job and Settlement Support | Nova International",
+      "description": "Guidance for people seeking work in Japan, from job introductions and preparation to housing and everyday life support.",
+      "keywords": [
+        "work in Japan support",
+        "jobs in Japan for foreign workers",
+        "foreign worker job support Japan",
+        "settlement support for workers Japan"
+      ]
+    },
+    "company": {
+      "title": "Company Profile | Nova International in Oyama, Tochigi",
+      "description": "Learn about Nova International, our services and our Oyama, Tochigi office supporting foreign talent and employers.",
+      "keywords": [
+        "Nova International Oyama",
+        "foreign talent support Oyama",
+        "Nova International Tochigi",
+        "foreign worker recruitment company Japan"
+      ]
+    },
+    "philosophy": {
+      "title": "Our Philosophy | Nova International",
+      "description": "Our approach to connecting foreign talent and employers through careful recruitment coordination and ongoing support.",
+      "keywords": [
+        "foreign talent support Japan",
+        "inclusive workplaces Japan",
+        "long-term employment support Japan"
+      ]
+    },
+    "contact": {
+      "title": "Contact Nova International | Oyama, Tochigi",
+      "description": "Contact Nova International about foreign talent recruitment, hiring coordination and settlement support in Tochigi, Japan.",
+      "keywords": [
+        "foreign recruitment consultation Tochigi",
+        "hire foreign talent Oyama",
+        "Nova International contact"
+      ]
+    },
+    "privacy": {
+      "title": "Privacy Policy | Nova International",
+      "description": "Read Nova International’s privacy policy and information about the handling of personal information.",
+      "keywords": [
+        "Nova International privacy policy",
+        "personal information policy"
+      ]
+    }
   },
   "Header": {
     "tagline": "Foreign talent recruitment & settlement support in Oyama, Tochigi",
@@ -18,15 +84,6 @@
     "openMenu": "Open navigation menu",
     "closeMenu": "Close navigation menu"
   },
-  "Pages": {
-    "home": "Welcome to the home",
-    "companies": "Welcome to companies",
-    "jobSeekers": "Welcome to job-seeker page",
-    "company": "Welcome to company profile",
-    "contact": "Welcome to contact page",
-    "philosophy": "Welcome to philosophy page",
-    "privacy": "Welcome to privacy policy page"
-  },
   "NotFound": {
     "title": "Page not found",
     "description": "The page you’re looking for doesn’t exist.",
@@ -42,10 +99,8 @@
     "contactHeading": "Contact",
     "postalCode": "〒323-0029",
     "address": "6-27-1 Johoku, Oyama, Tochigi, Castle Oyama 203",
-    "email": "info@example.com",
-    "emailNote": "placeholder",
     "privacyPolicy": "Privacy Policy",
-    "copyright": "© 2026 Nova International 株式会社. All rights reserved."
+    "copyright": "© {year} Nova International Co., Ltd. All rights reserved."
   },
   "PageHero": {
     "companies": {
@@ -219,7 +274,6 @@
     "storyEyebrow": "The logo story",
     "storyTitle": "Different paths, one shared direction.",
     "storyDescription": "Nova International exists to connect people across language, culture and experience. Our identity represents movement, connection and the belief that a better future is built together—not alone.",
-    "storyNote": "This introduction is a draft and can be updated with Nova International’s approved brand story.",
     "brandName": "NOVA INTERNATIONAL",
     "brandLegalName": "株式会社",
     "brandCaption": "A symbol of connection and forward movement."
@@ -227,10 +281,6 @@
   "CompanyProfile": {
     "companyNameLabel": "Company name / 会社名",
     "companyName": "Nova International 株式会社",
-    "representativeLabel": "Representative / 代表者",
-    "representative": "Placeholder — details to be confirmed",
-    "foundedLabel": "Founded / 設立",
-    "founded": "Placeholder — details to be confirmed",
     "addressLabel": "Address / 所在地",
     "address": "〒323-0029 栃木県小山市城北6丁目27-1 キャッスル小山 203",
     "phoneLabel": "Phone / 電話番号",
@@ -244,18 +294,46 @@
     "mapLabel": "Map showing Nova International in Oyama, Tochigi"
   },
   "PrivacyPolicy": {
-    "draftLabel": "Draft preview",
-    "draftNotice": "This is sample policy copy for layout review. Confirm and replace it with Nova International’s approved privacy policy before publication.",
-    "updatedLabel": "Last updated",
-    "updatedValue": "Draft",
     "contentsTitle": "On this page",
     "sections": [
-      { "title": "1. Information we may collect", "paragraphs": ["When you contact us or apply for support, we may receive details such as your name, email address, phone number, company name, and the information you choose to include in your message.", "Please avoid sending sensitive personal information through the general inquiry form unless we have asked you to provide it through an appropriate channel."] },
-      { "title": "2. How information may be used", "paragraphs": ["Information may be used to respond to inquiries, discuss recruitment and settlement support, coordinate requested services, and maintain communication with people and organizations that contact us.", "The final policy should describe the organization’s actual purposes and lawful basis for each use of personal information."] },
-      { "title": "3. Sharing and service providers", "paragraphs": ["Information may be handled by service providers who help operate the website or deliver requested communications. The final policy should identify the relevant categories of providers and explain the safeguards that apply.", "Personal information should not be shared for unrelated purposes without an appropriate basis or notice."] },
-      { "title": "4. Retention and security", "paragraphs": ["Information should be kept only for as long as needed for the purposes described in the approved policy or as otherwise required. Appropriate administrative and technical measures should be used to protect it.", "The retention periods and specific safeguards need to be confirmed by Nova International before this draft is published."] },
-      { "title": "5. Your requests", "paragraphs": ["You may contact Nova International to ask about personal information you have provided or to request an appropriate correction or deletion. Requests may require identity confirmation before they can be handled.", "The final policy should confirm which requests are available and the process and contact details for making them."] },
-      { "title": "6. Changes to this policy", "paragraphs": ["If the privacy policy changes, the approved version should explain how updates will be communicated and when they take effect."] }
+      {
+        "title": "1. Information we may collect",
+        "paragraphs": [
+          "When you contact us or apply for support, we may receive details such as your name, email address, phone number, company name, and the information you choose to include in your message.",
+          "Please avoid sending sensitive personal information through the general inquiry form unless we have asked you to provide it through an appropriate channel."
+        ]
+      },
+      {
+        "title": "2. How information may be used",
+        "paragraphs": [
+          "Information may be used to respond to inquiries, discuss recruitment and settlement support, coordinate requested services, and maintain communication with people and organizations that contact us.",
+          "We use the information you provide to respond to your inquiry and coordinate the recruitment or settlement support you request."
+        ]
+      },
+      {
+        "title": "3. Sharing and service providers",
+        "paragraphs": [
+          "We may use service providers to operate this website and deliver communications. They may handle personal information only as needed to provide those services."
+        ]
+      },
+      {
+        "title": "4. Retention and security",
+        "paragraphs": [
+          "We retain personal information only for as long as needed to respond to you, provide requested services, and meet legal requirements. We use appropriate administrative and technical safeguards to protect it."
+        ]
+      },
+      {
+        "title": "5. Your requests",
+        "paragraphs": [
+          "You may contact Nova International to ask about personal information you have provided or to request access, correction, or deletion. We may ask you to verify your identity before handling a request."
+        ]
+      },
+      {
+        "title": "6. Changes to this policy",
+        "paragraphs": [
+          "We will update this page when our privacy practices change and indicate the effective date of any revision."
+        ]
+      }
     ],
     "questionsTitle": "Questions about privacy?",
     "questionsDescription": "Contact Nova International with a privacy-related inquiry.",

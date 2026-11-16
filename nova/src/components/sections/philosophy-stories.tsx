@@ -53,7 +53,6 @@ export default async function PhilosophyStories({ locale }: PhilosophyStoriesPro
               {t("storyTitle")}
             </h2>
             <p className="mt-4 text-sm leading-relaxed text-copy-muted">{t("storyDescription")}</p>
-            <p className="mt-4 text-xs leading-relaxed text-copy-muted">{t("storyNote")}</p>
           </div>
         </div>
       </section>

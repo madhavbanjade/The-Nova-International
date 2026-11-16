@@ -6,8 +6,6 @@ type CompanyProfileDetailsProps = {
 
 const rows = [
   ["companyNameLabel", "companyName"],
-  ["representativeLabel", "representative"],
-  ["foundedLabel", "founded"],
   ["addressLabel", "address"],
   ["phoneLabel", "phone"],
   ["hoursLabel", "hours"],

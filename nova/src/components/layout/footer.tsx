@@ -18,6 +18,8 @@ type FooterProps = {
 export default async function Footer({ locale }: FooterProps) {
   const t = await getTranslations({ locale, namespace: "Footer" });
   const nav = await getTranslations({ locale, namespace: "Header" });
+  const publicEmail = process.env.MAIL_TO?.trim();
+  const year = process.env.COPYRIGHT_YEAR ?? "2026";
 
   return (
     <footer className="border-t-2 border-green bg-navy text-white">
@@ -64,16 +66,17 @@ export default async function Footer({ locale }: FooterProps) {
             <a href="tel:+81285425589" className="mt-2 block text-[13px] font-medium text-white transition-colors hover:text-green">
               0285-42-5589
             </a>
-            <p className="mt-2 flex flex-wrap items-baseline gap-x-1.5 text-[13px] text-white">
-              <span>{t("email")}</span>
-              <span className="text-[10px] text-footer-muted">({t("emailNote")})</span>
-            </p>
+            {publicEmail && (
+              <a href={`mailto:${publicEmail}`} className="mt-2 block break-all text-[13px] text-white transition-colors hover:text-green">
+                {publicEmail}
+              </a>
+            )}
           </address>
         </div>
 
         <div className="mt-12 flex flex-col gap-3 border-t border-navy-line pt-4 text-[10px] text-footer-muted sm:mt-14 sm:flex-row sm:items-center sm:justify-between">
           <Link href="/privacy" className="w-fit transition-colors hover:text-white">{t("privacyPolicy")}</Link>
-          <p>{t("copyright")}</p>
+          <p>{t("copyright", { year })}</p>
         </div>
       </div>
     </footer>

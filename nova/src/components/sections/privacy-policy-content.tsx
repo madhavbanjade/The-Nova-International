@@ -12,14 +12,6 @@ export default async function PrivacyPolicyContent({ locale }: PrivacyPolicyCont
   return (
     <section className="bg-white py-12 sm:py-16 lg:py-20">
       <div className="mx-auto w-full max-w-[1280px] px-5 sm:px-8 lg:px-10">
-        <div className="mb-10 flex flex-col gap-3 border-l-2 border-green bg-light px-5 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-6">
-          <div>
-            <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-green-dark">{t("draftLabel")}</p>
-            <p className="mt-1 text-sm leading-relaxed text-copy-muted">{t("draftNotice")}</p>
-          </div>
-          <p className="shrink-0 text-xs text-copy-muted">{t("updatedLabel")}: {t("updatedValue")}</p>
-        </div>
-
         <div className="grid gap-10 lg:grid-cols-[220px_minmax(0,760px)] lg:justify-center lg:gap-16">
           <aside className="h-fit lg:sticky lg:top-28">
             <h2 className="eyebrow mb-4 text-[10px]">{t("contentsTitle")}</h2>

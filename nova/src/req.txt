@@ -1,1 +1,31 @@
 when i am asking for you to desing please be remeber firtst see theme.css if there is anything or not if not and the task is repetetedv please add on that file.. and also do not write css by yourself if there is alternative in tailwind css of that use that one
+
+i will gave yoiu the buch of things read them and if we arenot doing that lets do it.. these are my final requirements for this project
+1. remove horizontal scrolling 
+2. find broken links
+3. add a mobile menu
+4. add a favicon
+5. fix page title
+6. add meta discription
+7. fix footer links
+8. add custom 404 page
+9. fix the copyright error
+10. compress images
+11. fix broken buttons
+12. add success message 
+13. add error message
+14. remove placeholder text
+15. remove unused navigation
+16. fix mobile overflow 
+17. make the logo clickable
+18. make the phone number cliekale 
+19. make the email clickable
+20. make evey page mobile optimized
+21. make website faster 
+22. make the website optimized as much as you can 
+23. add robot and sitemap
+24. make website seo friendly find the keywords and add into the pages 
+25. rank me on top...
+29. also the ideal folder structure like make utils/types for all the types and the logic in common folder you have a seperate file for images export so for that ideal folder structure 
+30. Do not skip typescript use 100 % type script code please 
+finally make no mistakes go through each line and fix one by one 
