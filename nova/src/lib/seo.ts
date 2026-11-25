@@ -33,7 +33,7 @@ export async function getPageMetadata(locale: string, page: SeoPage): Promise<Me
       canonical: url,
       languages: {
         en: localizedUrl("en", page),
-        "ja-JP": localizedUrl("jp", page),
+        ja: localizedUrl("jp", page),
         "x-default": localizedUrl("jp", page),
       },
     },

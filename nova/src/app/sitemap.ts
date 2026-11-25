@@ -16,18 +16,16 @@ const localizedUrl = (locale: string, path: string) =>
   new URL(`/${[locale, path].filter(Boolean).join("/")}`, siteUrl).toString();
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
-
   return pages.flatMap(({ path, priority }) =>
     routing.locales.map((locale) => ({
       url: localizedUrl(locale, path),
-      lastModified: now,
       changeFrequency: path === "" ? "weekly" as const : "monthly" as const,
       priority,
       alternates: {
         languages: {
           en: localizedUrl("en", path),
           ja: localizedUrl("jp", path),
+          "x-default": localizedUrl("jp", path),
         },
       },
     })),

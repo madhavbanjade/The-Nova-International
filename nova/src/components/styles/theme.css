@@ -1,6 +1,5 @@
 :root {
   --blue: #0b57b0;
-  --primary: var(--blue);
   --blue-dark: #073f82;
   --green: #6db33f;
   --green-dark: #4f8d29;
@@ -8,27 +7,26 @@
   --navy-line: #293b55;
   --footer-muted: #a9bfd8;
   --ink: #1f2937;
-  --muted: #64748b;
   --copy-muted: #64748b;
   --line: #dce6f0;
   --light: #f5f8fc;
   --white: #fff;
 
   --serif: var(--font-serif-en), var(--font-serif-jp), "Source Serif 4", "Noto Serif JP", serif;
-  --sans: var(--font-inter), var(--font-sans-jp), Inter, "Noto Sans JP", sans-serif;
+  --sans: var(--font-inter), Inter, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", Meiryo, "Yu Gothic", sans-serif;
 }
 
 @theme {
   --font-serif: var(--serif);
   --font-sans: var(--sans);
   --color-blue: var(--blue);
+  --color-blue-dark: var(--blue-dark);
   --color-green: var(--green);
   --color-green-dark: var(--green-dark);
   --color-navy: var(--navy);
   --color-navy-line: var(--navy-line);
   --color-footer-muted: var(--footer-muted);
   --color-ink: var(--ink);
-  --color-muted: var(--muted);
   --color-copy-muted: var(--copy-muted);
   --color-line: var(--line);
   --color-light: var(--light);

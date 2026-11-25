@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
 import { ViewTransition } from "react";
-import { hasLocale } from "next-intl";
-import { NextIntlClientProvider } from "next-intl";
-import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
-import { notFound } from "next/navigation";
-import { Geist, Inter, Noto_Sans_JP, Noto_Serif_JP, Source_Serif_4 } from "next/font/google";
+import { NextIntlClientProvider, type AbstractIntlMessages } from "next-intl";
+import { getMessages, getTranslations } from "next-intl/server";
+import { Inter, Noto_Serif_JP, Source_Serif_4 } from "next/font/google";
 import { routing } from "@/src/i18n/routing";
+import { setPageLocale } from "@/src/i18n/locale";
 import Header from "@/src/components/layout/header";
 import Footer from "@/src/components/layout/footer";
 import RouteScrollReset from "@/src/components/layout/route-scroll-reset";
@@ -26,25 +25,18 @@ const serifEn = Source_Serif_4({
   display: "swap",
 });
 
-const geist = Geist({
-  subsets: ["latin"],
-  variable: "--font-sans",
-  display: "swap",
-});
-
-const sansJp = Noto_Sans_JP({
-  weight: ["400", "500", "700"],
-  variable: "--font-sans-jp",
-  preload: false,
-  display: "swap",
-});
-
+// Japanese body text uses the OS Japanese sans fonts (see --sans in theme.css):
+// a web font for it adds ~100KB of render-blocking @font-face CSS.
+// One variable font covers both serif weights in half the @font-face rules.
 const serifJp = Noto_Serif_JP({
-  weight: ["600", "700"],
+  weight: "variable",
   variable: "--font-serif-jp",
   preload: false,
   display: "swap",
 });
+
+// Only the namespaces used by client components are sent to the browser.
+const clientNamespaces = ["Header", "Footer", "Forms"] as const;
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -61,8 +53,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     applicationName: siteName,
     robots: { index: true, follow: true },
     icons: {
-      icon: "/favicon.png",
-      shortcut: "/favicon.png",
+      icon: { url: "/favicon.png", type: "image/png", sizes: "192x192" },
+      apple: "/apple-icon.png",
     },
   };
 }
@@ -75,20 +67,21 @@ type LocaleLayoutProps = {
 export default async function LocaleLayout({ children, params }: LocaleLayoutProps) {
   const { locale } = await params;
 
-  if (!hasLocale(routing.locales, locale)) {
-    notFound();
-  }
-
-  setRequestLocale(locale);
+  setPageLocale(locale);
   const messages = await getMessages();
+  const clientMessages: AbstractIntlMessages = Object.fromEntries(
+    clientNamespaces.map((namespace) => [namespace, messages[namespace]]),
+  );
 
   return (
-    <html lang={locale === "jp" ? "ja" : locale} className={`${inter.variable} ${serifEn.variable} ${sansJp.variable} ${serifJp.variable} ${geist.variable} scroll-smooth font-sans`}>
+    <html lang={locale === "jp" ? "ja" : locale} className={`${inter.variable} ${serifEn.variable} ${serifJp.variable} scroll-smooth font-sans`}>
       <body className="overflow-x-clip bg-white font-sans text-base font-normal leading-[1.65] text-ink">
-        <NextIntlClientProvider messages={messages}>
+        <NextIntlClientProvider messages={clientMessages}>
           <Header />
           <RouteScrollReset />
-          <ViewTransition name="page-content">{children}</ViewTransition>
+          <ViewTransition name="page-content">
+            <main id="main-content">{children}</main>
+          </ViewTransition>
           <Footer locale={locale} />
         </NextIntlClientProvider>
       </body>

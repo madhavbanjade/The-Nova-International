@@ -41,15 +41,15 @@ export default function Header() {
 
       <div>
         <div className={`${siteContainerClass} flex min-h-[68px] items-center justify-between`}>
-          <Link href="/" aria-label={t("homeLabel")} className="relative block h-[34px] w-[150px] shrink-0 overflow-hidden sm:h-[42px] sm:w-[185px] lg:h-[46px] lg:w-[210px]">
+          <Link href="/" aria-label={t("homeLabel")} className="block w-[150px] shrink-0 sm:w-[185px] lg:w-[210px]">
             <Image
-              src="/logo-header.png"
+              src="/logo-header.webp"
               alt={t("homeLabel")}
-              width={1776}
-              height={896}
+              width={440}
+              height={99}
               unoptimized
-              priority
-              className="absolute left-0 top-[-17px] h-[76px] w-full max-w-none object-fill sm:top-[-20px] sm:h-[93px] lg:top-[-23px] lg:h-[106px]"
+              preload
+              className="h-auto w-full"
             />
           </Link>
 

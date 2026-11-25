@@ -3,7 +3,7 @@ import { pageHeroImages } from "@/src/lib/images";
 import InquiryForm from "@/src/components/sections/form";
 import FaqSection from "@/src/components/sections/faq";
 import JobSeekerJourney from "@/src/components/sections/job-seeker-journey";
-import { setRequestLocale } from "next-intl/server";
+import { setPageLocale } from "@/src/i18n/locale";
 import { getPageMetadata } from "@/src/lib/seo";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
 export default async function JobSeekersPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
-  setRequestLocale(locale);
+  setPageLocale(locale);
 
   return (
     <>

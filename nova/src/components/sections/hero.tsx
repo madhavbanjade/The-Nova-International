@@ -46,7 +46,7 @@ export default async function HomeHero({ locale, imageSrc }: HomeHeroProps) {
               preload
               placeholder="blur"
               blurDataURL={heroImagePlaceholder}
-              sizes="(max-width: 1023px) 100vw, 365px"
+              sizes="(max-width: 499px) 100vw, (max-width: 1023px) 460px, 560px"
               className="object-cover"
             />
           </div>

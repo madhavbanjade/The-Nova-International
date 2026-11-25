@@ -8,6 +8,10 @@ const nextConfig: NextConfig = {
   },
   cacheComponents: true,
   partialPrefetching: true,
+  experimental: {
+    // Styled 404 for URLs outside the [locale] root layout (e.g. /foo.php).
+    globalNotFound: true,
+  },
   turbopack: {
     rules: {
       "*.css": {

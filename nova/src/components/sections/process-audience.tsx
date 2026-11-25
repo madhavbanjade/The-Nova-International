@@ -48,16 +48,18 @@ export default function ProcessAudience({ eyebrow, title, overseasLabel, japanLa
         </Button>
       </div>
         </div>
-        <ol className="relative mt-10 grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-3 lg:grid-cols-6 lg:gap-5">
+        <div className="relative mt-10">
           <div aria-hidden="true" className="absolute left-3 right-3 top-[11px] hidden h-px bg-blue/25 lg:block" />
-          {steps.map((step, index) => (
-            <li key={`${index}-${step}`} className="relative">
-              <span className="relative z-10 grid size-6 place-items-center rounded-full border-2 border-blue bg-light text-[9px] font-semibold text-blue">{index + 1}</span>
-              <p className="mt-4 text-[9px] font-bold uppercase tracking-[0.14em] text-green">{stepLabels[index]}</p>
-              <h3 className="mt-1 font-serif text-sm font-semibold leading-snug text-ink">{step}</h3>
-            </li>
-          ))}
-        </ol>
+          <ol className="grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-3 lg:grid-cols-6 lg:gap-5">
+            {steps.map((step, index) => (
+              <li key={`${index}-${step}`} className="relative">
+                <span className="relative z-10 grid size-6 place-items-center rounded-full border-2 border-blue bg-light text-[9px] font-semibold text-blue">{index + 1}</span>
+                <p className="mt-4 text-[9px] font-bold uppercase tracking-[0.14em] text-green">{stepLabels[index]}</p>
+                <h3 className="mt-1 font-serif text-sm font-semibold leading-snug text-ink">{step}</h3>
+              </li>
+            ))}
+          </ol>
+        </div>
         <p aria-live="polite" className="mt-7 border-l-2 border-green bg-white px-4 py-3 text-xs text-copy-muted">
         {audience === "overseas" ? overseasNote : japanNote}
         </p>
