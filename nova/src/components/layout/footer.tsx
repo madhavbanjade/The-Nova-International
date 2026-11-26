@@ -40,8 +40,7 @@ export default async function Footer({ locale }: FooterProps) {
                 <span className="mt-1 text-[10px] font-medium tracking-[0.14em] text-footer-muted">{t("companyLegalName")}</span>
               </span>
             </Link>
-            <p className="mt-7 font-serif text-sm text-footer-muted">{t("japaneseTagline")}</p>
-            <p className="mt-1.5 text-xs text-footer-muted">{t("tagline")}</p>
+            <p className="mt-7 font-serif text-sm text-footer-muted">{t("tagline")}</p>
           </div>
 
           <nav className="min-w-0" aria-label={nav("mainNavigation")}>
