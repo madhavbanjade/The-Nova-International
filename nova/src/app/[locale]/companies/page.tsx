@@ -1,7 +1,6 @@
 import PageHero from "@/src/components/sections/pageHero";
 import { pageHeroImages } from "@/src/lib/images";
 import InquiryForm from "@/src/components/sections/form";
-import FaqSection from "@/src/components/sections/faq";
 import CompanyProcess from "@/src/components/sections/company-process";
 import { setPageLocale } from "@/src/i18n/locale";
 import { getPageMetadata } from "@/src/lib/seo";
@@ -19,7 +18,6 @@ export default async function CompaniesPage({ params }: { params: Promise<{ loca
     <>
       <PageHero locale={locale} page="companies" imageSrc={pageHeroImages.companies} />
       <CompanyProcess locale={locale} />
-      <FaqSection audience="companies" locale={locale} />
       <InquiryForm variant="companies" />
     </>
   );

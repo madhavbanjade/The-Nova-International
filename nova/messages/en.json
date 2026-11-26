@@ -1,59 +1,59 @@
 {
   "Metadata": {
-    "title": "Foreign Worker Recruitment & Support in Oyama, Tochigi | Nova International",
-    "description": "Foreign talent recruitment and settlement support in Oyama, Tochigi. Support for employers and people building a life and career in Japan.",
+    "title": "Recruitment, SSW & Life Support for Foreign Workers in Oyama, Tochigi | Nova International",
+    "description": "Nova International Co., Ltd. connects talented people with employment in Japan and supports businesses with reliable international workers: recruitment, SSW support, housing, visa guidance and daily life support.",
     "home": {
-      "title": "Foreign Talent Recruitment & Settlement Support | Nova International",
-      "description": "Recruitment coordination, pre-arrival preparation and settlement support for companies and foreign workers in Oyama, Tochigi.",
+      "title": "Building Connections. Creating Opportunities. | Nova International",
+      "description": "Recruitment & staffing, Specified Skilled Worker (SSW) support, settlement and housing assistance, visa guidance and automobile services in Oyama, Tochigi.",
       "keywords": [
         "foreign talent recruitment Japan",
-        "foreign worker support Tochigi",
-        "settlement support Japan",
-        "hire foreign workers Oyama"
+        "SSW registered support Tochigi",
+        "foreign worker support Oyama",
+        "housing and settlement support Japan",
+        "visa support Japan"
       ]
     },
     "companies": {
-      "title": "Hire and Support Foreign Talent in Japan | Nova International",
-      "description": "Practical foreign worker recruitment coordination, onboarding and long-term settlement support for employers in Oyama, Tochigi.",
+      "title": "Hire and Support International Workers in Japan | Nova International",
+      "description": "International talent recruitment, worker dispatch and staffing, SSW support, employment procedures and ongoing workplace follow-up for Japanese companies.",
       "keywords": [
         "hire foreign workers Japan",
-        "foreign talent recruitment Tochigi",
-        "foreign employee onboarding Japan",
-        "foreign worker retention support"
+        "SSW recruitment Japan",
+        "worker dispatch staffing Tochigi",
+        "foreign employee support Oyama"
       ]
     },
     "jobSeekers": {
-      "title": "Work in Japan: Job and Settlement Support | Nova International",
-      "description": "Guidance for people seeking work in Japan, from job introductions and preparation to housing and everyday life support.",
+      "title": "Your Journey in Japan Starts Here | Nova International",
+      "description": "Job opportunities in Japan, interview preparation, airport pickup, accommodation, municipal, banking and mobile phone procedures, and ongoing support after you start work.",
       "keywords": [
         "work in Japan support",
-        "jobs in Japan for foreign workers",
-        "foreign worker job support Japan",
+        "jobs in Japan for foreigners",
+        "airport pickup and accommodation Japan",
         "settlement support for workers Japan"
       ]
     },
     "company": {
-      "title": "Company Profile | Nova International in Oyama, Tochigi",
-      "description": "Learn about Nova International, our services and our Oyama, Tochigi office supporting foreign talent and employers.",
+      "title": "Company Profile | Nova International Co., Ltd. in Oyama, Tochigi",
+      "description": "About Nova International Co., Ltd.: our services, vision and mission, and our office at Castle Oyama 203, 6-27-1 Johoku, Oyama City, Tochigi.",
       "keywords": [
         "Nova International Oyama",
-        "foreign talent support Oyama",
-        "Nova International Tochigi",
-        "foreign worker recruitment company Japan"
+        "Nova International Co., Ltd.",
+        "foreign worker recruitment company Tochigi"
       ]
     },
     "philosophy": {
-      "title": "Our Philosophy | Nova International",
-      "description": "Our approach to connecting foreign talent and employers through careful recruitment coordination and ongoing support.",
+      "title": "Our Vision, Mission & Philosophy | Nova International",
+      "description": "Our vision of a trusted international partner connecting people and businesses across borders. Let's grow together and create a better future.",
       "keywords": [
-        "foreign talent support Japan",
-        "inclusive workplaces Japan",
-        "long-term employment support Japan"
+        "Nova International philosophy",
+        "international partner Japan",
+        "foreign talent support Japan"
       ]
     },
     "contact": {
       "title": "Contact Nova International | Oyama, Tochigi",
-      "description": "Contact Nova International about foreign talent recruitment, hiring coordination and settlement support in Tochigi, Japan.",
+      "description": "Contact Nova International about international talent, jobs in Japan, housing, visa and residence status guidance, or automobile services. Phone: 0285-42-5589.",
       "keywords": [
         "foreign recruitment consultation Tochigi",
         "hire foreign talent Oyama",
@@ -70,13 +70,12 @@
     }
   },
   "Header": {
-    "tagline": "Foreign talent recruitment & settlement support in Oyama, Tochigi",
-    "businessHours": "Mon–Sat 8:00–17:00",
+    "tagline": "Building Connections. Creating Opportunities. Supporting Better Futures.",
     "homeLabel": "Nova International home",
     "mainNavigation": "Main navigation",
     "mobileNavigation": "Mobile navigation",
     "home": "Home",
-    "companies": "For Companies",
+    "companies": "For Businesses",
     "jobSeekers": "For Job Seekers",
     "philosophy": "Philosophy",
     "company": "Company Profile",
@@ -94,43 +93,43 @@
     "companyName": "NOVA INTERNATIONAL",
     "companyLegalName": "株式会社",
     "japaneseTagline": "一緒に成長・より良い未来を創る",
-    "tagline": "Growing together, building a better future.",
+    "tagline": "Let’s grow together and create a better future.",
     "quickLinks": "Quick links",
     "contactHeading": "Contact",
     "postalCode": "〒323-0029",
-    "address": "6-27-1 Johoku, Oyama, Tochigi, Castle Oyama 203",
+    "address": "Castle Oyama 203, 6-27-1 Johoku, Oyama City, Tochigi Prefecture, Japan",
     "privacyPolicy": "Privacy Policy",
     "copyright": "© {year} Nova International Co., Ltd. All rights reserved."
   },
   "PageHero": {
     "companies": {
-      "eyebrow": "FOR COMPANIES / 企業の方へ",
-      "title": "Build a workforce that can grow with you.",
-      "description": "Practical recruitment and settlement support for companies welcoming foreign talent.",
+      "eyebrow": "FOR BUSINESSES / 企業の方へ",
+      "title": "The Right People Make the Difference.",
+      "description": "Finding dependable employees is essential for every successful business. At Nova International, we understand the challenges Japanese companies face in recruiting and retaining international talent.",
       "alt": "Coworkers collaborating around a table"
     },
     "jobSeekers": {
       "eyebrow": "FOR JOB SEEKERS / 求職者の方へ",
-      "title": "Find work that opens new possibilities.",
-      "description": "Personal guidance to help you find a role, settle in, and build a future in Japan.",
+      "title": "Your Journey in Japan Starts Here.",
+      "description": "Starting a new life in Japan is an exciting opportunity, but it can also bring challenges. At Nova International, we are here to make that journey easier.",
       "alt": "Colleagues greeting each other at work"
     },
     "company": {
       "eyebrow": "COMPANY PROFILE / 会社概要",
-      "title": "Connecting people, workplaces, and communities.",
-      "description": "Learn about Nova International and the team supporting foreign talent in Oyama.",
+      "title": "About Nova International Co., Ltd.",
+      "description": "Nova International Co., Ltd. is committed to creating connections between people, businesses, and opportunities.",
       "alt": "A bright, modern office interior"
     },
     "philosophy": {
       "eyebrow": "OUR PHILOSOPHY / 企業理念",
-      "title": "Growing together toward a better future.",
-      "description": "We build lasting relationships through practical support for people and the companies they join.",
+      "title": "Let’s grow together and create a better future.",
+      "description": "Building Connections. Creating Opportunities. Supporting Better Futures.",
       "alt": "A team working together in a shared office"
     },
     "contact": {
       "eyebrow": "CONTACT / お問い合わせ",
-      "title": "Let’s start a conversation.",
-      "description": "Tell us what your company needs. We’ll help you find the right next step.",
+      "title": "Contact Nova International",
+      "description": "Whether you are a company looking for international talent, a job seeker searching for opportunities in Japan, or someone looking for housing or automobile services, or guidance on Japanese visa and residence status procedures, we are happy to hear from you.",
       "alt": "A welcoming workspace ready for a conversation"
     },
     "privacy": {
@@ -145,8 +144,8 @@
     "companiesTitle": "Tell us about your hiring needs.",
     "jobSeekersEyebrow": "Apply / 求職者の方へ",
     "jobSeekersTitle": "Tell us about yourself.",
-    "contactEyebrow": "Inquiry form",
-    "contactTitle": "How can we help?",
+    "contactEyebrow": "Nova International Co., Ltd.",
+    "contactTitle": "Our team is ready to listen, understand your needs, and help you find the right solution.",
     "nameLabel": "Name / お名前",
     "namePlaceholder": "Your name",
     "companyLabel": "Company / 会社名",
@@ -157,9 +156,9 @@
     "phonePlaceholder": "000-0000-0000",
     "inquiryLabel": "Inquiry type / お問い合わせ種別",
     "inquiryPlaceholder": "Select an inquiry type",
-    "inquiryHiring": "Hiring foreign workers",
-    "inquiryJobSeeking": "Job-seeker support",
-    "inquiryOther": "Other",
+    "inquiryHiring": "Hiring international talent",
+    "inquiryJobSeeking": "Working in Japan",
+    "inquiryOther": "Housing, visa, automobile or other",
     "messageLabel": "Message / お問い合わせ内容",
     "messagePlaceholder": "Please tell us how we can help.",
     "nameWarning": "Please enter your name.",
@@ -174,124 +173,75 @@
     "submitSuccess": "Thank you. Your inquiry has been sent.",
     "submitError": "We couldn’t send your inquiry. Please try again or contact us by phone.",
     "callUs": "Call us",
-    "visitUs": "Visit us",
-    "businessHours": "Mon–Sat 8:00–17:00"
-  },
-  "FAQs": {
-    "eyebrow": "FAQ",
-    "companies": {
-      "title": "Questions from employers",
-      "q1": "What industries do you support?",
-      "a1": "We support a broad range, including manufacturing, construction, hotels, cleaning, food service, logistics, warehouses, and professional roles. Eligibility varies by role and visa status.",
-      "q2": "Can you help with just one hire?",
-      "a2": "Yes. We can discuss support for a single hire or multiple hires and tailor the scope to your hiring needs.",
-      "q3": "Do you guarantee visa approval?",
-      "a3": "Visa eligibility and approval depend on each person’s circumstances and applicable rules. We can discuss the process, but cannot guarantee an outcome."
-    },
-    "jobSeekers": {
-      "title": "Before you apply",
-      "q1": "Do I have to pay to ask a question?",
-      "a1": "No. Initial inquiries are free. We will explain any applicable procedures before you decide to continue.",
-      "q2": "Can you guarantee me a job?",
-      "a2": "We cannot promise a job placement, but we can guide you through your job search and applications.",
-      "q3": "Will you help after I arrive?",
-      "a3": "We can provide settlement support to help you get started with daily life and your new community."
-    }
+    "visitUs": "Visit us"
   },
   "CompanySections": {
-    "stepsEyebrow": "Step by step",
-    "stepsTitle": "A clear path from hiring need to stable employment.",
-    "stepLabel": "Step {number}",
-    "steps": [
-      "Consultation",
-      "Candidate introduction & online interview",
-      "Visa process coordination",
-      "Pre-arrival training",
-      "Life support after arrival",
-      "Long-term retention support"
+    "eyebrow": "For Businesses",
+    "supportTitle": "Our business support includes:",
+    "intro": "We help businesses connect with suitable foreign workers and provide support throughout the employment journey.",
+    "supportItems": [
+      "International talent recruitment and employment placement.",
+      "Worker dispatch and staffing solutions.",
+      "Specified Skilled Worker (SSW) recruitment and support.",
+      "Assistance with employment-related procedures.",
+      "Multilingual communication and consultation.",
+      "Ongoing follow-up and workplace support."
     ],
-    "rolesEyebrow": "Roles & responsibilities",
-    "rolesTitle": "Everyone knows what comes next.",
-    "novaHandles": "Nova International handles",
-    "companyHandles": "Your company handles",
-    "novaTasks": [
-      "Candidate sourcing and introductions",
-      "Interview coordination and interpretation support",
-      "Visa-process coordination with an administrative scrivener",
-      "Pre-arrival guidance, housing and life setup",
-      "Regular follow-up after employment begins"
-    ],
-    "companyTasks": [
-      "Clear role and employment conditions",
-      "Fair candidate assessment and selection",
-      "Employment contract and workplace onboarding",
-      "Safe, inclusive workplace management",
-      "Day-to-day work instruction and evaluation"
-    ],
-    "whoEyebrow": "Who we help",
-    "whoTitle": "For teams ready to hire with care and confidence.",
-    "whoDescription": "We support companies hiring foreign workers for the first time, teams seeking a more dependable support structure, and employers focused on long-term retention—not simply filling a vacancy.",
-    "whoItems": [
-      "First-time employers of foreign talent",
-      "Growing teams with multiple vacancies",
-      "Companies improving onboarding and retention"
-    ],
-    "contactTitle": "One point of contact",
-    "contactDescription": "We coordinate communication around interviews, visa procedures, preparation, housing and life setup—helping your team stay informed throughout.",
-    "contactButton": "Discuss your needs"
+    "closingTitle": "Let’s build a stronger workforce together.",
+    "goal": "Our goal is to build long-term relationships between employers and employees through trust, understanding, and mutual growth.",
+    "contactButton": "Contact Nova International"
   },
   "JobSeekerSections": {
-    "journeyEyebrow": "Work in Japan",
-    "journeyTitle": "A clear, supported journey.",
-    "stepLabel": "Step {number}",
-    "step1": "Tell us about your experience and goals",
-    "step2": "Meet suitable companies online",
-    "step3": "Prepare documents and coordinate visa steps",
-    "step4": "Learn before arriving in Japan",
-    "step5": "Set up housing and daily life",
-    "step6": "Receive continued support after starting work",
-    "clarityTitle": "We explain things clearly.",
-    "clarityDescription": "Simple language and multilingual coordination help you understand job conditions, procedures and daily-life expectations before making decisions.",
-    "languageNote": "Languages vary by availability. Please ask us about support in your preferred language.",
-    "arrivalEyebrow": "After arrival",
-    "arrivalTitle": "Support for work—and everyday life.",
-    "arrival1Title": "Housing & utilities",
-    "arrival1Description": "Help preparing housing, electricity, water and other essentials.",
-    "arrival2Title": "Local life setup",
-    "arrival2Description": "Guidance on local offices, transportation and shopping.",
-    "arrival3Title": "Regular check-ins",
-    "arrival3Description": "Ongoing follow-up after you begin working."
+    "eyebrow": "For Job Seekers",
+    "listTitle": "We can help you with:",
+    "intro1": "We help international job seekers explore employment opportunities and provide guidance as they begin their careers and lives in Japan.",
+    "intro2": "From the first consultation to settling into your workplace, our team is committed to supporting you at every important step.",
+    "items": [
+      "Exploring suitable job opportunities in Japan.",
+      "Understanding the recruitment process.",
+      "Preparing for interviews and employment.",
+      "Airport pickup and accommodation guidance.",
+      "Municipal, banking, and mobile phone procedures.",
+      "Workplace communication and daily-life consultation.",
+      "Ongoing support after starting employment."
+    ],
+    "closingTitle": "Your dreams. Your opportunities. Your future in Japan.",
+    "closing": "No matter where you come from, your dreams and ambitions matter to us."
   },
   "PhilosophySections": {
-    "valuesEyebrow": "Our values",
-    "valuesTitle": "How we show up, every day.",
-    "value1Title": "Listen with care",
-    "value1Description": "We take time to understand each person’s perspective.",
-    "value2Title": "Act with integrity",
-    "value2Description": "We value honest, clear and thoughtful support.",
-    "value3Title": "Stay for the journey",
-    "value3Description": "We build lasting relationships beyond the first placement.",
-    "storyEyebrow": "The logo story",
-    "storyTitle": "Different paths, one shared direction.",
-    "storyDescription": "Nova International exists to connect people across language, culture and experience. Our identity represents movement, connection and the belief that a better future is built together—not alone.",
+    "valuesEyebrow": "Nova International Co., Ltd.",
+    "valuesTitle": "Building Connections. Creating Opportunities. Supporting Better Futures.",
+    "value1Title": "Our Vision",
+    "value1Description": "To become a trusted international partner connecting people and businesses across borders.",
+    "value2Title": "Our Mission",
+    "value2Description": "To create meaningful opportunities, provide reliable support, and contribute to a society where people from different backgrounds can work, live, and grow together.",
+    "value3Title": "Our Philosophy",
+    "value3Description": "Let’s grow together and create a better future.",
+    "storyEyebrow": "Nova International Co., Ltd.",
+    "storyTitle": "Let’s grow together and create a better future.",
+    "storyDescription": "We believe that international connections create new possibilities. By understanding different cultures, respecting individual needs, and working together, we can create a brighter future for everyone.",
     "brandName": "NOVA INTERNATIONAL",
     "brandLegalName": "株式会社",
-    "brandCaption": "A symbol of connection and forward movement."
+    "brandCaption": "Your Future, Our Commitment. Let’s Grow Together."
   },
   "CompanyProfile": {
+    "aboutEyebrow": "About Nova International Co., Ltd.",
+    "aboutTitle": "Building Connections. Creating Opportunities. Supporting Better Futures.",
+    "aboutParagraphs": [
+      "Our mission is to support international talent in building successful lives in Japan while helping Japanese businesses develop a strong and diverse workforce.",
+      "Through recruitment, staffing, foreign worker support, housing assistance, guidance on Japanese visa and residence status procedures (visa renewal and extension applications) and automobile-related services, we aim to provide practical solutions that make life and business easier."
+    ],
     "companyNameLabel": "Company name / 会社名",
-    "companyName": "Nova International 株式会社",
+    "companyName": "Nova International Co., Ltd.",
     "addressLabel": "Address / 所在地",
-    "address": "〒323-0029 栃木県小山市城北6丁目27-1 キャッスル小山 203",
+    "address": "Castle Oyama 203, 6-27-1 Johoku, Oyama City, Tochigi Prefecture, Japan",
     "phoneLabel": "Phone / 電話番号",
     "phone": "0285-42-5589",
-    "hoursLabel": "Business hours / 営業時間",
-    "hours": "Monday–Saturday, 8:00–17:00",
     "servicesLabel": "Services / 事業内容",
-    "services": "Foreign talent recruitment coordination, settlement support, training, housing and long-term follow-up",
+    "services": "Recruitment & Staffing Services; Registered Support Services (SSW); Daily Life & Settlement Support; Real Estate & Housing Services; Automobile Sales & Purchase; Visa, Immigration & Documentation Support",
     "accessEyebrow": "Access / アクセス",
-    "mapTitle": "Visit us in Oyama.",
-    "mapLabel": "Map showing Nova International in Oyama, Tochigi"
+    "mapTitle": "Nova International Co., Ltd.",
+    "mapLabel": "Map showing Nova International Co., Ltd. in Oyama, Tochigi"
   },
   "PrivacyPolicy": {
     "contentsTitle": "On this page",
@@ -340,68 +290,63 @@
     "contactLink": "Contact us"
   },
   "HomeSections": {
-    "whyEyebrow": "Why Nova International",
-    "whyTitle": "A trusted bridge between people.",
-    "whyDescription": "We don’t see placement as the finish line. We help build relationships where companies and people can grow together.",
-    "value1Title": "Personal, attentive support",
-    "value1Description": "Clear communication and practical care shaped around each situation.",
-    "value2Title": "Balanced for both sides",
-    "value2Description": "We listen to companies and workers equally to support durable outcomes.",
-    "value3Title": "Local, long-term follow-up",
-    "value3Description": "Based in Oyama, we remain present long after the first day of work.",
-    "helpEyebrow": "How we help",
-    "helpTitle": "Support that continues beyond hiring.",
-    "helpDescription": "We connect every practical detail, understanding both the company’s hiring needs and each worker’s new life in Japan.",
-    "service1Title": "Careful support system",
-    "service1Description": "Thoughtful support at every stage.",
-    "service2Title": "Multilingual support",
-    "service2Description": "Clear communication across languages.",
-    "service3Title": "Settling-in follow-up",
-    "service3Description": "Help with housing and daily life.",
-    "service4Title": "Regular visits",
-    "service4Description": "Ongoing check-ins and coordination.",
-    "service5Title": "Flexible talent sourcing",
-    "service5Description": "Support for one person or a growing team.",
-    "service6Title": "Housing arrangement",
-    "service6Description": "Help preparing a place to call home.",
-    "processEyebrow": "Our process",
-    "processTitle": "From first conversation to long-term success.",
-    "overseas": "Workers overseas",
-    "inJapan": "Already in Japan",
-    "stepLabel": "Step {number}",
-    "step1": "Consultation",
-    "step2": "Candidate introduction & online interview",
-    "step3": "Visa process coordination",
-    "step4": "Pre-arrival training",
-    "step5": "Life support after arrival",
-    "step6": "Long-term retention support",
-    "processNote": "For overseas candidates, support includes pre-arrival training and travel preparation.",
-    "processNoteJapan": "For candidates already in Japan, the process is adapted to visa and relocation needs.",
-    "industriesEyebrow": "Industries",
-    "industriesTitle": "Connecting capable people with meaningful work.",
-    "industry1Title": "Manufacturing",
-    "industry1Japanese": "製造業",
-    "industry2Title": "Construction",
-    "industry2Japanese": "建設業",
-    "industry3Title": "Hotels & cleaning",
-    "industry3Japanese": "ホテル・清掃",
-    "industry4Title": "Food service",
-    "industry4Japanese": "外食業",
-    "industry5Title": "Logistics & warehouse",
-    "industry5Japanese": "物流・倉庫",
-    "industry6Title": "Office & professional",
-    "industry6Japanese": "オフィス・専門職"
+    "helpEyebrow": "Our Services",
+    "helpTitle": "Our services go beyond recruitment.",
+    "helpDescription": "From employment placement and foreign worker support to housing assistance and everyday life guidance, we provide comprehensive support to help individuals and businesses move forward with confidence. With a people-first approach, multilingual communication, and a strong commitment to trust and professionalism, we work together to create opportunities that benefit everyone.",
+    "service1Title": "Recruitment & Staffing Services",
+    "service1Description": "We connect Japanese companies with motivated international talent. We support businesses in finding suitable employees and help job seekers discover opportunities that match their skills and ambitions.",
+    "service2Title": "Registered Support Services (SSW)",
+    "service2Description": "We provide guidance and ongoing assistance to foreign workers under Japan’s Specified Skilled Worker (SSW) program, helping them adapt to their workplace and daily life in Japan.",
+    "service3Title": "Daily Life & Settlement Support",
+    "service3Description": "Moving to a new country can be challenging. We assist with airport pickup, accommodation arrangements, municipal procedures, bank accounts, mobile phone services, and essential daily-life guidance.",
+    "service4Title": "Real Estate & Housing Services",
+    "service4Description": "Finding a comfortable place to live is an important part of starting a new life. We help individuals and families explore rental housing and accommodation options in Japan.",
+    "service5Title": "Automobile Sales & Purchase",
+    "service5Description": "We also support customers looking to buy or sell vehicles, helping them explore suitable automobile options and convenient services.",
+    "service6Title": "Visa, Immigration & Documentation Support",
+    "service6Description": "Making Your Journey in Japan Easier and More Secure.",
+    "whyEyebrow": "Why Choose Nova International?",
+    "whyTitle": "More Than a Service Provider – A Partner You Can Trust.",
+    "whyDescription": "At Nova International, we believe successful relationships are built on trust, understanding, and continuous support. Here is what makes our approach different:",
+    "value1Title": "People First",
+    "value1Description": "We treat every individual with respect and understand that every person has unique goals and circumstances.",
+    "value2Title": "Multilingual Communication",
+    "value2Description": "We aim to make communication easier through Japanese, English, Nepali, Hindi, and other language support according to availability.",
+    "value3Title": "Comprehensive Assistance",
+    "value3Description": "We support people beyond recruitment, including guidance for employment, accommodation, and daily life in Japan.",
+    "value4Title": "Reliable Business Partnerships",
+    "value4Description": "We value long-term relationships with companies and work to understand their workforce requirements.",
+    "value5Title": "Continuous Support",
+    "value5Description": "Our relationship does not end when someone starts a job. We believe ongoing communication and follow-up are important for long-term success.",
+    "visaTitle": "Visa, Immigration & Documentation Support",
+    "visaSubtitle": "Making Your Journey in Japan Easier and More Secure.",
+    "visaIntro1": "Understanding visa procedures and preparing the necessary documents in Japan can sometimes be complicated, especially for people unfamiliar with Japanese rules and systems.",
+    "visaIntro2": "At Nova International Co., Ltd., we help make the process easier by providing guidance and coordinating with qualified immigration and legal professionals when necessary.",
+    "visaIntro3": "Whether you are coming to Japan for work, changing your residence status, renewing your visa, or preparing important documents, we aim to connect you with the right support.",
+    "visaListTitle": "Our support includes:",
+    "visaItems": [
+      "Guidance on Japanese visa and residence status procedures.",
+      "Support for visa renewal and extension applications.",
+      "Assistance with change of residence status procedures.",
+      "Specified Skilled Worker (SSW) documentation support.",
+      "Employment-related documentation and coordination.",
+      "Assistance in preparing and organizing required documents.",
+      "Referrals and coordination with qualified immigration specialists, lawyers and administrative scriveners.",
+      "General consultation regarding immigration-related procedures."
+    ],
+    "visaGoal": "Our goal is to reduce confusion, save time, and help individuals and businesses navigate the necessary procedures with greater confidence.",
+    "visaClosing": "Your paperwork, our support, a smoother journey in Japan."
   },
   "HomeHero": {
-    "eyebrow": "Recruitment & settlement support",
-    "title": "Hiring and retaining foreign talent,",
-    "accent": "with confidence.",
-    "description": "From interviews and visa-process coordination to pre-arrival training, housing, daily-life setup and long-term follow-up—we stand beside companies and workers at every step.",
-    "companiesButton": "For Companies",
+    "eyebrow": "Welcome to Nova International Co., Ltd.",
+    "title": "Building Connections. Creating Opportunities.",
+    "accent": "Supporting Better Futures.",
+    "description": "At Nova International Co., Ltd., we believe that every person deserves an opportunity to grow, succeed, and build a better future. We are committed to connecting talented people with meaningful employment opportunities in Japan while supporting businesses in finding reliable and skilled international workers.",
+    "companiesButton": "For Businesses",
     "jobSeekersButton": "For Job Seekers",
-    "tagline": "Growing together, building a better future.",
+    "tagline": "Your Future, Our Commitment. Let’s Grow Together.",
     "imageAlt": "A diverse team meeting around a table",
-    "supportTitle": "Before arrival to settlement",
-    "supportDescription": "Consistent, human support."
+    "supportTitle": "People-first approach",
+    "supportDescription": "Multilingual communication, trust and professionalism."
   }
 }

@@ -34,7 +34,6 @@ export default function Header() {
               <Phone aria-hidden="true" className="h-3.5 w-3.5" />
               0285-42-5589
             </a>
-            <span className="text-[9px] font-medium text-blue-100">{t("businessHours")}</span>
           </div>
         </div>
       </div>

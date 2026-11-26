@@ -1,36 +1,27 @@
-import { CalendarCheck, Globe, HandHeart, Home, KeyRound, Users, Factory, Building2, Hotel, Utensils, Boxes, BriefcaseBusiness } from "lucide-react";
+import { Car, Check, FileText, Globe, HandHeart, Home, Users } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { Card, CardContent } from "@/src/components/ui/card";
-import ProcessAudience from "@/src/components/sections/process-audience";
 
 type HomeSectionsProps = { locale: string };
 
 export default async function HomeSections({ locale }: HomeSectionsProps) {
   const t = await getTranslations({ locale, namespace: "HomeSections" });
-  const values = ["value1", "value2", "value3"] as const;
+  const values = ["value1", "value2", "value3", "value4", "value5"] as const;
   const services = [
-    { icon: HandHeart, key: "service1" },
+    { icon: Users, key: "service1" },
     { icon: Globe, key: "service2" },
-    { icon: Home, key: "service3" },
-    { icon: CalendarCheck, key: "service4" },
-    { icon: Users, key: "service5" },
-    { icon: KeyRound, key: "service6" },
+    { icon: HandHeart, key: "service3" },
+    { icon: Home, key: "service4" },
+    { icon: Car, key: "service5" },
+    { icon: FileText, key: "service6" },
   ] as const;
-  const steps = ["step1", "step2", "step3", "step4", "step5", "step6"] as const;
-  const industries = [
-    { icon: Factory, key: "industry1" },
-    { icon: Building2, key: "industry2" },
-    { icon: Hotel, key: "industry3" },
-    { icon: Utensils, key: "industry4" },
-    { icon: Boxes, key: "industry5" },
-    { icon: BriefcaseBusiness, key: "industry6" },
-  ] as const;
+  const visaItems = t.raw("visaItems") as string[];
 
   return (
     <>
       <section className="bg-white py-14 sm:py-16 lg:py-20">
         <div className="mx-auto w-full max-w-[1280px] px-5 sm:px-8 lg:px-10">
-          <div className="max-w-[560px]">
+          <div className="max-w-[640px]">
             <p className="eyebrow mb-3 text-[10px]">{t("helpEyebrow")}</p>
             <h2 className="font-serif text-3xl font-semibold leading-tight tracking-[-0.03em] text-ink sm:text-4xl">{t("helpTitle")}</h2>
             <p className="mt-4 text-sm leading-relaxed text-copy-muted">{t("helpDescription")}</p>
@@ -49,17 +40,6 @@ export default async function HomeSections({ locale }: HomeSectionsProps) {
           </div>
         </div>
       </section>
-
-      <ProcessAudience
-        eyebrow={t("processEyebrow")}
-        title={t("processTitle")}
-        overseasLabel={t("overseas")}
-        japanLabel={t("inJapan")}
-        overseasNote={t("processNote")}
-        japanNote={t("processNoteJapan")}
-        stepLabels={steps.map((_, index) => t("stepLabel", { number: index + 1 }))}
-        steps={steps.map((key) => t(key))}
-      />
 
       <section className="bg-navy py-14 text-white sm:py-16 lg:py-20">
         <div className="mx-auto grid w-full max-w-[1280px] gap-8 px-5 sm:px-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20 lg:px-10">
@@ -83,22 +63,29 @@ export default async function HomeSections({ locale }: HomeSectionsProps) {
       </section>
 
       <section className="bg-white py-14 sm:py-16 lg:py-20">
-        <div className="mx-auto w-full max-w-[1280px] px-5 sm:px-8 lg:px-10">
-          <div className="mx-auto max-w-[620px] text-center">
-            <p className="eyebrow mb-3 text-[10px]">{t("industriesEyebrow")}</p>
-            <h2 className="font-serif text-3xl font-semibold leading-tight tracking-[-0.03em] text-ink sm:text-4xl">{t("industriesTitle")}</h2>
+        <div className="mx-auto grid w-full max-w-[1080px] grid-cols-1 items-start gap-8 px-5 sm:px-8 lg:grid-cols-2 lg:gap-16 lg:px-10">
+          <div>
+            <h2 className="font-serif text-3xl font-semibold leading-tight tracking-[-0.03em] text-ink sm:text-4xl">{t("visaTitle")}</h2>
+            <p className="mt-4 text-sm font-semibold text-blue">{t("visaSubtitle")}</p>
+            <p className="mt-3 text-sm leading-relaxed text-copy-muted">{t("visaIntro1")}</p>
+            <p className="mt-3 text-sm leading-relaxed text-copy-muted">{t("visaIntro2")}</p>
+            <p className="mt-3 text-sm leading-relaxed text-copy-muted">{t("visaIntro3")}</p>
           </div>
-          <div className="mx-auto mt-8 grid max-w-[850px] grid-cols-1 overflow-hidden border border-line sm:grid-cols-2 lg:grid-cols-3">
-            {industries.map(({ icon: Icon, key }) => (
-              <div key={key} className="flex min-h-[76px] items-center gap-3 border-b border-r border-line px-5 py-4 last:border-b-0">
-                <Icon aria-hidden="true" className="size-5 shrink-0 text-blue" />
-                <div>
-                  <h3 className="font-serif text-sm font-semibold text-ink">{t(`${key}Title`)}</h3>
-                  <p className="text-[10px] leading-relaxed text-copy-muted">{t(`${key}Japanese`)}</p>
-                </div>
-              </div>
-            ))}
-          </div>
+          <Card className="rounded-md border border-line border-t-2 border-t-green bg-light py-0 shadow-none ring-0">
+            <CardContent className="px-6 py-6 sm:px-8 sm:py-8">
+              <h3 className="font-serif text-lg font-semibold text-ink">{t("visaListTitle")}</h3>
+              <ul className="mt-3 divide-y divide-line">
+                {visaItems.map((item) => (
+                  <li key={item} className="flex items-start gap-2.5 py-2.5 text-xs leading-relaxed text-ink">
+                    <Check aria-hidden="true" className="mt-0.5 h-3.5 w-3.5 shrink-0 text-green" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-4 text-xs leading-relaxed text-copy-muted">{t("visaGoal")}</p>
+              <p className="mt-3 font-serif text-sm font-semibold text-ink">{t("visaClosing")}</p>
+            </CardContent>
+          </Card>
         </div>
       </section>
     </>

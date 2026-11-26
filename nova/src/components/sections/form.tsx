@@ -233,7 +233,6 @@ export default function InquiryForm({ variant }: InquiryFormProps) {
                 <Phone aria-hidden="true" className="mb-3 h-4 w-4 text-blue" />
                 <h3 className="text-[10px] font-semibold uppercase tracking-[0.16em] text-green">{t("callUs")}</h3>
                 <a href="tel:+81285425589" className="mt-1 block text-base font-semibold text-blue">0285-42-5589</a>
-                <p className="mt-1 text-[10px] text-copy-muted">{t("businessHours")}</p>
               </div>
               <div className="border-t-2 border-green bg-light p-5">
                 <MapPin aria-hidden="true" className="mb-3 h-4 w-4 text-blue" />

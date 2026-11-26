@@ -15,30 +15,31 @@ export default async function HomeHero({ locale, imageSrc }: HomeHeroProps) {
 
   return (
     <section className="relative isolate overflow-hidden bg-light">
-      <div aria-hidden="true" className="absolute inset-y-0 right-0 hidden w-[38%] bg-[#edf5fb] md:block" />
-      <div className="relative mx-auto grid w-full max-w-[1280px] grid-cols-1 items-center gap-10 px-5 py-12 sm:px-8 md:py-14 lg:min-h-[500px] lg:grid-cols-[minmax(0,1fr)_minmax(380px,0.9fr)] lg:gap-14 lg:px-10 lg:py-12">
+      <div aria-hidden="true" className="absolute -right-24 -top-24 size-[420px] rounded-full bg-blue/5 blur-2xl" />
+      <div aria-hidden="true" className="absolute inset-y-0 right-0 hidden w-[34%] bg-[#edf5fb] lg:block" />
+      <div className="relative mx-auto grid w-full max-w-[1280px] grid-cols-1 items-center gap-12 px-5 py-14 sm:px-8 md:py-16 lg:min-h-[600px] lg:grid-cols-[minmax(0,1.1fr)_minmax(380px,0.9fr)] lg:gap-16 lg:px-10 lg:py-20">
         <div className="relative z-10 motion-rise-in">
-          <p className="eyebrow mb-4">{t("eyebrow")}</p>
-          <h1 className="max-w-[400px] font-serif text-[clamp(2.55rem,4.1vw,3rem)] font-semibold leading-[1.12] tracking-[-0.035em] text-ink">
-            {t("title")} <span className="text-blue">{t("accent")}</span>
+          <h1 className="max-w-[680px] font-serif text-[clamp(2.3rem,4.6vw,3.9rem)] font-semibold leading-[1.1] tracking-[-0.035em] text-ink">
+            {t("title")} <span className="block text-blue">{t("accent")}</span>
           </h1>
-          <p className="mt-4 max-w-[400px] text-sm leading-relaxed text-copy-muted">{t("description")}</p>
-          <div className="mt-6 flex flex-wrap gap-2">
-            <Button render={<Link href="/companies" />} nativeButton={false} variant="primary" size="sm" className="h-9 gap-3 rounded-sm px-4 font-bold">
-              {t("companiesButton")} <ArrowRight aria-hidden="true" className="h-3.5 w-3.5" />
+          <p className="mt-6 max-w-[540px] text-base leading-relaxed text-copy-muted">{t("description")}</p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Button render={<Link href="/companies" />} nativeButton={false} variant="primary" size="sm" className="h-11 gap-3 rounded-md px-6 text-sm font-bold shadow-md">
+              {t("companiesButton")} <ArrowRight aria-hidden="true" className="h-4 w-4" />
             </Button>
-            <Button render={<Link href="/job-seekers" />} nativeButton={false} variant="outline" size="sm" className="h-9 gap-3 rounded-sm px-4 font-bold">
-              {t("jobSeekersButton")} <ArrowRight aria-hidden="true" className="h-3.5 w-3.5" />
+            <Button render={<Link href="/job-seekers" />} nativeButton={false} variant="outline" size="sm" className="h-11 gap-3 rounded-md bg-white px-6 text-sm font-bold">
+              {t("jobSeekersButton")} <ArrowRight aria-hidden="true" className="h-4 w-4" />
             </Button>
           </div>
-          <p className="mt-7 flex items-center gap-2 text-xs font-serif text-ink">
-            <span aria-hidden="true" className="h-px w-7 bg-green" />
+          <p className="mt-10 flex items-center gap-3 border-t border-line pt-5 font-serif text-sm text-ink">
+            <span aria-hidden="true" className="h-0.5 w-8 bg-green" />
             {t("tagline")}
           </p>
         </div>
 
-        <div className="relative mx-auto h-[260px] w-full max-w-[460px] motion-rise-in sm:h-[320px] lg:h-[360px] lg:max-w-none [animation-delay:120ms]">
-          <div className="absolute inset-0 overflow-hidden rounded-sm lg:rounded-br-[64px]">
+        <div className="relative mx-auto w-full max-w-[560px] motion-rise-in lg:max-w-none [animation-delay:120ms]">
+          <div aria-hidden="true" className="absolute -bottom-5 -right-5 hidden h-full w-full rounded-sm rounded-br-[72px] border-2 border-green/40 sm:block" />
+          <div className="relative h-[300px] overflow-hidden rounded-sm shadow-xl sm:h-[380px] lg:h-[460px] lg:rounded-br-[72px]">
             <Image
               src={imageSrc}
               alt={t("imageAlt")}
@@ -46,17 +47,18 @@ export default async function HomeHero({ locale, imageSrc }: HomeHeroProps) {
               preload
               placeholder="blur"
               blurDataURL={heroImagePlaceholder}
-              sizes="(max-width: 499px) 100vw, (max-width: 1023px) 460px, 560px"
+              sizes="(max-width: 499px) 100vw, (max-width: 1023px) 560px, 560px"
               className="object-cover"
             />
+            <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-navy/30 via-transparent to-transparent" />
           </div>
-          <div className="absolute -bottom-4 left-3 z-10 flex max-w-[calc(100%-1.5rem)] items-center gap-3 rounded-md bg-white px-3 py-2.5 shadow-lg sm:-left-5 sm:px-4">
-            <span className="grid size-9 shrink-0 place-items-center rounded-full bg-green/10 text-green">
-              <HandHeart aria-hidden="true" className="size-4" />
+          <div className="absolute -bottom-6 left-4 z-10 flex max-w-[calc(100%-2rem)] items-center gap-3 rounded-md bg-white px-4 py-3 shadow-xl sm:-left-6">
+            <span className="grid size-10 shrink-0 place-items-center rounded-full bg-green/10 text-green">
+              <HandHeart aria-hidden="true" className="size-5" />
             </span>
             <span className="min-w-0">
-              <span className="block text-xs font-semibold text-ink">{t("supportTitle")}</span>
-              <span className="block text-[10px] text-copy-muted">{t("supportDescription")}</span>
+              <span className="block text-sm font-semibold text-ink">{t("supportTitle")}</span>
+              <span className="block text-xs text-copy-muted">{t("supportDescription")}</span>
             </span>
           </div>
         </div>

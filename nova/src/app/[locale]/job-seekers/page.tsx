@@ -1,7 +1,6 @@
 import PageHero from "@/src/components/sections/pageHero";
 import { pageHeroImages } from "@/src/lib/images";
 import InquiryForm from "@/src/components/sections/form";
-import FaqSection from "@/src/components/sections/faq";
 import JobSeekerJourney from "@/src/components/sections/job-seeker-journey";
 import { setPageLocale } from "@/src/i18n/locale";
 import { getPageMetadata } from "@/src/lib/seo";
@@ -19,7 +18,6 @@ export default async function JobSeekersPage({ params }: { params: Promise<{ loc
     <>
       <PageHero locale={locale} page="jobSeekers" imageSrc={pageHeroImages.jobSeekers} />
       <JobSeekerJourney locale={locale} />
-      <FaqSection audience="jobSeekers" locale={locale} />
       <InquiryForm variant="jobSeekers" />
     </>
   );
