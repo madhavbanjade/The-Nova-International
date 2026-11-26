@@ -18,12 +18,12 @@ export default async function HomeHero({ locale, imageSrc }: HomeHeroProps) {
       <div aria-hidden="true" className="absolute -right-24 -top-24 size-[420px] rounded-full bg-blue/5 blur-2xl" />
       <div aria-hidden="true" className="absolute inset-y-0 right-0 hidden w-[34%] bg-[#edf5fb] lg:block" />
       <div className="relative mx-auto grid w-full max-w-[1280px] grid-cols-1 items-center gap-12 px-5 py-14 sm:px-8 md:py-16 lg:min-h-[600px] lg:grid-cols-[minmax(0,1.1fr)_minmax(380px,0.9fr)] lg:gap-16 lg:px-10 lg:py-20">
-        <div className="relative z-10 motion-rise-in">
-          <h1 className="max-w-[680px] font-serif text-[clamp(2.3rem,4.6vw,3.9rem)] font-semibold leading-[1.1] tracking-[-0.035em] text-ink">
+        <div className="relative z-10 text-center motion-rise-in lg:text-left">
+          <h1 className="mx-auto max-w-[680px] lg:mx-0 font-serif text-[clamp(2.3rem,4.6vw,3.9rem)] font-semibold leading-[1.1] tracking-[-0.035em] text-ink">
             {t("title")} <span className="block text-blue">{t("accent")}</span>
           </h1>
-          <p className="mt-6 max-w-[540px] text-base leading-relaxed text-copy-muted">{t("description")}</p>
-          <div className="mt-8 flex flex-wrap gap-3">
+          <p className="mx-auto mt-6 max-w-[540px] lg:mx-0 text-base leading-relaxed text-copy-muted">{t("description")}</p>
+          <div className="mt-8 flex flex-wrap justify-center gap-3 lg:justify-start">
             <Button render={<Link href="/companies" />} nativeButton={false} variant="primary" size="sm" className="h-11 gap-3 rounded-md px-6 text-sm font-bold shadow-md">
               {t("companiesButton")} <ArrowRight aria-hidden="true" className="h-4 w-4" />
             </Button>
@@ -31,7 +31,7 @@ export default async function HomeHero({ locale, imageSrc }: HomeHeroProps) {
               {t("jobSeekersButton")} <ArrowRight aria-hidden="true" className="h-4 w-4" />
             </Button>
           </div>
-          <p className="mt-10 flex items-center gap-3 border-t border-line pt-5 font-serif text-sm text-ink">
+          <p className="mt-10 flex items-center justify-center gap-3 lg:justify-start border-t border-line pt-5 font-serif text-sm text-ink">
             <span aria-hidden="true" className="h-0.5 w-8 bg-green" />
             {t("tagline")}
           </p>
