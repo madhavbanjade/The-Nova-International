@@ -23,11 +23,11 @@ export default async function HomeHero({ locale, imageSrc }: HomeHeroProps) {
             {t("title")} <span className="block text-blue">{t("accent")}</span>
           </h1>
           <p className="mx-auto mt-6 max-w-[540px] lg:mx-0 text-base leading-relaxed text-copy-muted">{t("description")}</p>
-          <div className="mt-8 flex flex-wrap justify-center gap-3 lg:justify-start">
-            <Button render={<Link href="/companies" />} nativeButton={false} variant="primary" size="sm" className="h-11 gap-3 rounded-md px-6 text-sm font-bold shadow-md">
+          <div className="mt-8 flex flex-nowrap justify-center gap-2 sm:gap-3 lg:justify-start">
+            <Button render={<Link href="/companies" />} nativeButton={false} variant="primary" size="sm" className="h-11 gap-2 rounded-md px-3.5 text-xs sm:gap-3 sm:px-6 sm:text-sm font-bold shadow-md">
               {t("companiesButton")} <ArrowRight aria-hidden="true" className="h-4 w-4" />
             </Button>
-            <Button render={<Link href="/job-seekers" />} nativeButton={false} variant="outline" size="sm" className="h-11 gap-3 rounded-md bg-white px-6 text-sm font-bold">
+            <Button render={<Link href="/job-seekers" />} nativeButton={false} variant="outline" size="sm" className="h-11 gap-2 rounded-md bg-white px-3.5 text-xs sm:gap-3 sm:px-6 sm:text-sm font-bold">
               {t("jobSeekersButton")} <ArrowRight aria-hidden="true" className="h-4 w-4" />
             </Button>
           </div>
